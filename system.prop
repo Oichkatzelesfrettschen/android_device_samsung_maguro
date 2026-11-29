@@ -1,6 +1,3 @@
-# RIL: the tuna shim wraps libsec-ril.so on the XMM6260 IPC channel
-rild.libpath=/vendor/lib/libsecril-shim.so
-rild.libargs=-d /dev/ttys0 --
 telephony.lteOnCdmaDevice=0
 ro.telephony.call_ring.multiple=false
 ro.telephony.default_network=0

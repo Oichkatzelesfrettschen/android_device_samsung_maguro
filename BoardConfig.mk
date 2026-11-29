@@ -19,3 +19,4 @@ include device/samsung/tuna/BoardConfig.mk
 TARGET_OTA_ASSERT_DEVICE := maguro,tuna
 
 TARGET_SYSTEM_PROP += device/samsung/maguro/system.prop
+TARGET_VENDOR_PROP += device/samsung/maguro/vendor.prop
